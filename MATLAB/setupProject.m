@@ -16,8 +16,10 @@ Product = ["MATLAB"
     "Communications Toolbox"
     "Statistics and Machine Learning Toolbox"
     "RF Toolbox"
-    "DSP System Toolbox"];
-Required = [true; true; true; true; true; false; false; false];
+    "DSP System Toolbox"
+    "Signal Processing Toolbox"];
+% Communications Toolbox requires the DSP System and Signal Processing toolboxes.
+Required = [true; true; true; true; true; false; false; true; true];
 
 installedProducts = ver;
 Installed = ismember(Product, string({installedProducts.Name}));
