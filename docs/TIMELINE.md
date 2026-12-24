@@ -23,7 +23,7 @@ This is a working plan. Update it when the scope or dates change.
 - [ ] Confirm every member is an enrolled student and at least 18 years old
 - [ ] Choose the team representative (one per entry, receives any prize)
 - [ ] Read the [official rules](https://www.mathworks.com/academia/students/competitions/student-challenge/global-student-challenge.html) and register using the form on that page
-- [ ] Install Antenna Toolbox, Communications Toolbox and DSP System Toolbox (required by Communications Toolbox); RF Toolbox is optional
+- [x] Install Antenna Toolbox, Communications Toolbox and DSP System Toolbox (required by Communications Toolbox); RF Toolbox is optional
 - [x] Add `LICENSE` (MIT), `.gitignore`, and the folders `data/sample/`, `tests/`
 - [x] Keep `MATLAB/` for source code, `Simulink/` for models and `Images/` for figures
 - [x] Start the generative AI log (`docs/ai-usage-log.md`): date, tool, task, what was kept, who checked it
