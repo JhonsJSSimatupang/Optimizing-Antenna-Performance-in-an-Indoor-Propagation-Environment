@@ -35,8 +35,8 @@ This is a working plan. Update it when the scope or dates change.
 - [ ] Choose the frequency band (suggested start: 2.4 GHz)
 - [ ] Define the room: size, wall materials, furniture, transmitter area, receiver points
 - [ ] Define success metrics (see below)
-- [ ] Design one antenna element with `design` and check its pattern and matching
-- [ ] Run a small indoor ray tracing test and record the run time
+- [x] Design one antenna element with `design` and check its pattern and matching
+- [x] Run a small indoor ray tracing test and record the run time
 - [ ] Test `installedAntenna` with a few nearby objects and record memory use and run time
 - [ ] Decide which parts use full-wave analysis and which use ray tracing
 
