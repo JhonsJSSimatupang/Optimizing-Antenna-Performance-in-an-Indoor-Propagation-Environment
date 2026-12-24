@@ -57,9 +57,12 @@ The final system configuration and optimization approach will be determined duri
 ```text
 Optimizing-Antenna-Performance/
 │
-├── MATLAB/
-├── Simulink/
-├── Images/
+├── MATLAB/        Source code
+├── Simulink/      Models
+├── Images/        Figures
+├── data/sample/   Small sample inputs
+├── tests/         MATLAB unit tests
+├── docs/          Timeline and AI usage log
 │
 ├── README.md
 └── LICENSE

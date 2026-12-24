@@ -24,9 +24,9 @@ This is a working plan. Update it when the scope or dates change.
 - [ ] Choose the team representative (one per entry, receives any prize)
 - [ ] Read the [official rules](https://www.mathworks.com/academia/students/competitions/student-challenge/global-student-challenge.html) and register using the form on that page
 - [ ] Install Antenna Toolbox and Communications Toolbox; check whether RF Toolbox and DSP System Toolbox are needed
-- [ ] Add `LICENSE` (MIT or BSD 2-Clause), `.gitignore`, and the folders `src/`, `models/`, `data/sample/`, `tests/`
-- [ ] Decide what happens to the existing `MATLAB/`, `Simulink/` and `Images/` folders
-- [ ] Start the generative AI log (`docs/ai-usage-log.md`): date, tool, prompt summary, what was kept, who checked it
+- [x] Add `LICENSE` (MIT), `.gitignore`, and the folders `data/sample/`, `tests/`
+- [x] Keep `MATLAB/` for source code, `Simulink/` for models and `Images/` for figures
+- [x] Start the generative AI log (`docs/ai-usage-log.md`): date, tool, task, what was kept, who checked it
 - [ ] Assign an owner to each workstream below
 
 ## Phase 1: Research and feasibility (4 Jan - 17 Jan)
