@@ -8,3 +8,4 @@ member who reviewed and tested the output; leave it as `pending` until then.
 | 2026-12-25 | Claude Code (Claude Sonnet 5.6) | Summarize the competition rules and the project 206 brief | Requirements used for planning | pending |
 | 2026-12-25 | Claude Code (Claude Sonnet 5.6) | Draft the project timeline | `docs/TIMELINE.md` | pending |
 | 2026-12-25 | Claude Code (Claude Sonnet 5.6) with MATLAB MCP Server | Set up the repository and a product check script | `LICENSE`, `.gitignore`, `MATLAB/setupProject.m`, folders | pending |
+| 2026-12-25 | Claude Code (Claude Sonnet 5.6) with MATLAB MCP Server | Write scenario parameters, receiver grid, free-space reference, coverage metrics and unit tests (5 of 5 passed) | `MATLAB/`, `tests/tProjectBasics.m` | pending |
