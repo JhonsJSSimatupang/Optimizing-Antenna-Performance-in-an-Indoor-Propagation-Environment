@@ -27,7 +27,8 @@ for k = 1:numel(candidates)
     peakGainDbi(k) = max(pattern(elements{k}, config.frequency, -180:5:180, -90:5:90), [], "all");
 end
 matching = table(candidates.', s11AtDesign, lossDb, peakGainDbi, ...
-    VariableNames=["Element", "S11_dB", "MismatchLoss_dB", "PeakGain_dBi"])
+    VariableNames=["Element", "S11_dB", "MismatchLoss_dB", "PeakGain_dBi"]);
+disp(matching)
 
 %% Coverage of the room
 names = ["isotropic", candidates];
@@ -45,7 +46,8 @@ end
 
 results = arrayfun(@(k) coverageMetrics(power(:, k), config), 1:numel(names));
 coverage = [table(names.', VariableNames="Antenna"), struct2table(results), ...
-    table(runTimeSeconds)]
+    table(runTimeSeconds)];
+disp(coverage)
 
 %% Sensitivity to the number of reflections
 reflectionCounts = (0:3).';
@@ -61,7 +63,8 @@ for k = 1:numel(reflectionCounts)
     meanPowerDbm(k) = result.meanPowerDbm;
     percentile5Dbm(k) = result.percentile5Dbm;
 end
-convergence = table(reflectionCounts, meanPowerDbm, percentile5Dbm, traceSeconds)
+convergence = table(reflectionCounts, meanPowerDbm, percentile5Dbm, traceSeconds);
+disp(convergence)
 
 %% Figures and tables
 matchingFigure = figure(Theme="light");
